@@ -1,0 +1,96 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px var(--page-padding) 100px;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--color-accent);
+  margin: 20px auto 0;
+  border-radius: var(--radius-full);
+}
+
+.lastUpdated {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.contentSection {
+  margin-bottom: 40px;
+}
+
+.contentSection h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  margin-top: 30px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.contentSection p {
+  margin-bottom: 16px;
+  color: var(--color-text-secondary);
+}
+
+.contentSection ul {
+  margin-bottom: 20px;
+  padding-left: 20px;
+  color: var(--color-text-secondary);
+}
+
+.contentSection li {
+  margin-bottom: 8px;
+}
+
+.contactBox {
+  background: var(--color-bg-warm);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.contactBox h3 {
+  color: var(--color-primary);
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.contactBox p {
+  margin-bottom: 8px;
+  color: var(--color-text-secondary);
+}
+
+.contactBox a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.contactBox a:hover {
+  opacity: 0.8;
+}

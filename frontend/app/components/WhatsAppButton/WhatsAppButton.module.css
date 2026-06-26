@@ -1,0 +1,72 @@
+.wrapper {
+  position: fixed;
+  bottom: var(--space-xl);
+  right: var(--space-xl);
+  z-index: var(--z-toast);
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-md);
+}
+
+.tooltip {
+  background: var(--color-surface);
+  color: var(--color-text);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  animation: slideInRight 0.3s var(--ease-out);
+  white-space: nowrap;
+}
+
+.tooltipClose {
+  font-size: var(--fs-lg);
+  color: var(--color-text-muted);
+  line-height: 1;
+  padding: 0 4px;
+}
+
+.tooltipClose:hover {
+  color: var(--color-text);
+}
+
+.button {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-full);
+  background: var(--color-whatsapp);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  transition: all var(--duration-normal) var(--ease-out);
+  animation: scaleIn 0.4s var(--ease-spring), pulse-glow 3s ease-in-out infinite 1s;
+  flex-shrink: 0;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    bottom: var(--space-md);
+    right: var(--space-md);
+  }
+
+  .button {
+    width: 52px;
+    height: 52px;
+  }
+
+  .button svg {
+    width: 24px;
+    height: 24px;
+  }
+}
