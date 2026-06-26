@@ -10,7 +10,10 @@ const TIME_SLOTS = [
   "02:00 PM - 03:00 PM",
   "03:00 PM - 04:00 PM",
   "04:00 PM - 05:00 PM",
-  "05:00 PM - 06:00 PM (Sat only)"
+  "05:00 PM - 06:00 PM",
+  "06:00 PM - 07:00 PM",
+  "07:00 PM - 08:00 PM",
+  "08:00 PM - 09:00 PM"
 ];
 
 export default function EyeTestBanner() {
@@ -31,7 +34,7 @@ export default function EyeTestBanner() {
       const d = new Date(val);
       const day = d.getDay(); // 0 = Sunday, 6 = Saturday
       if (day !== 0 && day !== 6) {
-        setDateWarning("Please select a Saturday or Sunday. Free testing is only available on weekends.");
+        setDateWarning("Please select a Saturday or Sunday. Eye testing is only available on weekends.");
       } else {
         setDateWarning("");
       }
@@ -47,7 +50,7 @@ export default function EyeTestBanner() {
     const d = new Date(date);
     const day = d.getDay();
     if (day !== 0 && day !== 6) {
-      setDateWarning("Free eye testing is only available on weekends (Saturdays and Sundays). Please select a weekend date.");
+      setDateWarning("Eye testing is only available on weekends (Saturdays and Sundays). Please select a weekend date.");
       return;
     }
 
@@ -64,7 +67,7 @@ export default function EyeTestBanner() {
 
       if (!res.ok) throw new Error("Booking failed");
       setIsSuccess(true);
-      
+
       // Reset form
       setName("");
       setPhone("");
@@ -86,39 +89,39 @@ export default function EyeTestBanner() {
         <div className={styles.content}>
           <span className={styles.tag}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" />
             </svg>
             Every Saturday & Sunday
           </span>
-          <h2 className={styles.title}>Free Eye Testing</h2>
+          <h2 className={styles.title}>Eye Testing</h2>
           <p className={styles.subtitle}>
-            Get your eyes tested by our certified optometrists — absolutely free. 
+            Get your eyes tested by our certified optometrists.
             Walk in or book your slot in advance.
           </p>
           <div className={styles.schedule}>
             <div className={styles.day}>
               <span className={styles.dayName}>Saturday</span>
-              <span className={styles.dayTime}>10:00 AM – 6:00 PM</span>
+              <span className={styles.dayTime}>10:00 AM – 9:00 PM</span>
             </div>
             <div className={styles.divider}></div>
             <div className={styles.day}>
               <span className={styles.dayName}>Sunday</span>
-              <span className={styles.dayTime}>10:00 AM – 4:00 PM</span>
+              <span className={styles.dayTime}>10:00 AM – 9:00 PM</span>
             </div>
           </div>
           <div className={styles.actions}>
-            <button 
-              type="button" 
+            <button
+              type="button"
               className="btn btn--accent btn--lg"
               onClick={() => setIsModalOpen(true)}
             >
               Book Your Slot
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="m9 18 6-6-6-6"/>
+                <path d="m9 18 6-6-6-6" />
               </svg>
             </button>
-            <a 
-              href="https://wa.me/919422906969?text=Hi!%20I'd%20like%20to%20book%20an%20eye%20test%20appointment." 
+            <a
+              href="https://wa.me/919422143176?text=Hi!%20I'd%20like%20to%20book%20an%20eye%20test%20appointment."
               className="btn btn--outline"
               target="_blank"
               rel="noopener noreferrer"
@@ -175,9 +178,9 @@ export default function EyeTestBanner() {
               justifyContent: "space-between",
               alignItems: "center"
             }}>
-              <h3 style={{ margin: 0, fontFamily: "var(--font-secondary)", fontSize: "1.3rem", fontWeight: 600 }}>Book Free Eye Test</h3>
-              <button 
-                type="button" 
+              <h3 style={{ margin: 0, fontFamily: "var(--font-secondary)", fontSize: "1.3rem", fontWeight: 600 }}>Book Eye Test</h3>
+              <button
+                type="button"
                 onClick={() => { setIsModalOpen(false); setIsSuccess(false); }}
                 style={{ background: "none", border: "none", color: "white", fontSize: "1.5rem", cursor: "pointer", padding: 0 }}
               >
@@ -194,9 +197,9 @@ export default function EyeTestBanner() {
                   <p style={{ color: "var(--color-text-secondary)", fontSize: "0.95rem", lineHeight: 1.5, marginBottom: "24px" }}>
                     Thank you for booking a slot. Our optical consultant will contact you via phone shortly to confirm your preferred time slot.
                   </p>
-                  <button 
-                    type="button" 
-                    className="btn btn--accent" 
+                  <button
+                    type="button"
+                    className="btn btn--accent"
                     onClick={() => { setIsModalOpen(false); setIsSuccess(false); }}
                     style={{ width: "100%" }}
                   >
@@ -209,9 +212,9 @@ export default function EyeTestBanner() {
                     {/* Name */}
                     <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                       <label style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--color-primary)" }}>Full Name *</label>
-                      <input 
-                        type="text" 
-                        required 
+                      <input
+                        type="text"
+                        required
                         placeholder="Enter your name"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
@@ -221,9 +224,9 @@ export default function EyeTestBanner() {
                     {/* Phone */}
                     <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                       <label style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--color-primary)" }}>Phone Number *</label>
-                      <input 
-                        type="tel" 
-                        required 
+                      <input
+                        type="tel"
+                        required
                         placeholder="Enter 10-digit mobile number"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
@@ -233,8 +236,8 @@ export default function EyeTestBanner() {
                     {/* Email */}
                     <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                       <label style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--color-primary)" }}>Email Address (Optional)</label>
-                      <input 
-                        type="email" 
+                      <input
+                        type="email"
                         placeholder="Enter your email"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
@@ -244,17 +247,17 @@ export default function EyeTestBanner() {
                     {/* Date */}
                     <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                       <label style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--color-primary)" }}>Preferred Date (Sat/Sun Only) *</label>
-                      <input 
-                        type="date" 
-                        required 
+                      <input
+                        type="date"
+                        required
                         value={date}
                         onChange={handleDateChange}
-                        style={{ 
-                          padding: "10px 14px", 
-                          border: dateWarning ? "1px solid var(--color-error)" : "1px solid var(--color-border)", 
-                          borderRadius: "var(--border-radius-md)", 
-                          fontSize: "0.95rem", 
-                          outline: "none", 
+                        style={{
+                          padding: "10px 14px",
+                          border: dateWarning ? "1px solid var(--color-error)" : "1px solid var(--color-border)",
+                          borderRadius: "var(--border-radius-md)",
+                          fontSize: "0.95rem",
+                          outline: "none",
                           backgroundColor: "var(--color-bg)",
                           color: "var(--color-text)"
                         }}
@@ -266,7 +269,7 @@ export default function EyeTestBanner() {
                     {/* Time Slot */}
                     <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                       <label style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--color-primary)" }}>Preferred Time Slot *</label>
-                      <select 
+                      <select
                         value={timeSlot}
                         onChange={(e) => setTimeSlot(e.target.value)}
                         style={{ padding: "10px 14px", border: "1px solid var(--color-border)", borderRadius: "var(--border-radius-md)", fontSize: "0.95rem", outline: "none", backgroundColor: "var(--color-bg)", color: "var(--color-text)" }}
@@ -278,9 +281,9 @@ export default function EyeTestBanner() {
                     </div>
                   </div>
 
-                  <button 
-                    type="submit" 
-                    className="btn btn--accent" 
+                  <button
+                    type="submit"
+                    className="btn btn--accent"
                     disabled={isSubmitting || !!dateWarning}
                     style={{ width: "100%", padding: "14px", fontWeight: 600, opacity: (isSubmitting || !!dateWarning) ? 0.6 : 1, cursor: (isSubmitting || !!dateWarning) ? "not-allowed" : "pointer" }}
                   >

@@ -7,10 +7,10 @@ export const metadata = {
 
 export default function StoreLocatorPage() {
   // Google Maps embed URL pointing to Shivaji Chowk, Arvi, Maharashtra 442201
-  const mapEmbedUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3725.1328406560946!2d78.22919927604473!3d20.987309989201416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd407519bf749df%3A0xe54fb7a28e833b3e!2sShivaji%20Chowk%2C%20Arvi%2C%20Maharashtra%20442201!5e0!3m2!1sen!2sin!4v1719245100000!5m2!1sen!2sin";
-  
+  const mapEmbedUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1608.1719267520548!2d78.22597922764011!3d20.996670254227464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd415616b8f7523%3A0x2b5b3f351e316251!2sWANKHEDE%20OPTICAL!5e0!3m2!1sen!2sin!4v1782490704317!5m2!1sen!2sin";
+
   // Direct Google Maps navigation URL
-  const directionsUrl = "https://maps.app.goo.gl/uP4G7q9xKzS4Npef9"; // Gaurakshan Complex Shivaji Chowk Arvi search link
+  const directionsUrl = "https://maps.app.goo.gl/PVktdFUeEEwrowjd6"; // Gaurakshan Complex Shivaji Chowk Arvi search link
 
   return (
     <div className={styles.container}>
@@ -62,8 +62,7 @@ export default function StoreLocatorPage() {
                 <div className={styles.infoText}>
                   <h4>Showroom Hours</h4>
                   <p>
-                    Monday – Saturday: 10:00 AM – 8:00 PM<br />
-                    Sunday: 10:00 AM – 4:00 PM
+                    Open Daily: 10:00 AM – 9:00 PM
                   </p>
                 </div>
               </div>
@@ -74,7 +73,7 @@ export default function StoreLocatorPage() {
                   <h4>Optician & Eye Testing</h4>
                   <p>
                     Certified computer eye exam diagnostics.<br />
-                    <strong>Saturdays & Sundays only.</strong>
+                    <strong>Saturdays & Sundays: 10:00 AM – 9:00 PM</strong>
                   </p>
                 </div>
               </div>
@@ -83,7 +82,7 @@ export default function StoreLocatorPage() {
                 <span className={styles.infoIcon}>📞</span>
                 <div className={styles.infoText}>
                   <h4>Call Us</h4>
-                  <p>+91 94229 06969</p>
+                  <p>+91 94221 43176</p>
                 </div>
               </div>
             </div>
@@ -107,7 +106,7 @@ export default function StoreLocatorPage() {
             </a>
 
             <a
-              href="https://wa.me/919422906969?text=Hi%20Wankhede%20Optical,%20I'm%20navigating%20to%20your%20store%20and%20had%20a%20question..."
+              href="https://wa.me/919422143176?text=Hi%20Wankhede%20Optical,%20I'm%20navigating%20to%20your%20store%20and%20had%20a%20question..."
               target="_blank"
               rel="noopener noreferrer"
               className={`${styles.actionBtn} ${styles.btnWhatsapp}`}

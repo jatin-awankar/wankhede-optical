@@ -37,7 +37,7 @@ export default function AdminBlogsPage() {
       setBlogs(data);
     } catch (err) {
       console.warn("⚠️ API blog fetch failed. Loading mock articles database...", err.message);
-      
+
       // Fallback mock articles
       setBlogs([
         {
@@ -46,7 +46,7 @@ export default function AdminBlogsPage() {
           title: "How Often Should You Get a Computer Eye Checkup?",
           slug: "computer-eye-checkup-frequency",
           summary: "Do you stare at monitors all day? Learn the primary indicators that suggest you are overdue for an optician vision diagnostic exam.",
-          content: "### Staring at Screens all day?\n\nIf you work on computer monitors for more than 5 hours daily, your eye muscles are constantly under stress. Optometrists recommend visiting Wankhede Optical at Shivaji Chowk, Arvi once every 12 months for a free computerized eye test diagnostic. Focus fatigue can lead to myopia developments.",
+          content: "### Staring at Screens all day?\n\nIf you work on computer monitors for more than 5 hours daily, your eye muscles are constantly under stress. Optometrists recommend visiting Wankhede Optical at Shivaji Chowk, Arvi once every 12 months for a computerized eye test diagnostic. Focus fatigue can lead to myopia developments.",
           category: "Eyecare Tips",
           readTime: "4 min read",
           image: "/images/blog/blog-1.jpg",
@@ -80,9 +80,9 @@ export default function AdminBlogsPage() {
 
     if (searchQuery.trim() !== "") {
       const q = searchQuery.toLowerCase();
-      result = result.filter(b => 
-        b.title.toLowerCase().includes(q) || 
-        b.category.toLowerCase().includes(q) || 
+      result = result.filter(b =>
+        b.title.toLowerCase().includes(q) ||
+        b.category.toLowerCase().includes(q) ||
         b.summary.toLowerCase().includes(q)
       );
     }
@@ -167,7 +167,7 @@ export default function AdminBlogsPage() {
       fetchBlogs();
     } catch (err) {
       console.warn("⚠️ API save failed. Persisting in-memory mock blog...", err.message);
-      
+
       if (editingPost) {
         // Mock PUT
         setBlogs(prev => prev.map(p => (p._id === editingPost._id || p.id === editingPost.id) ? { ...p, ...payload } : p));
@@ -310,7 +310,7 @@ export default function AdminBlogsPage() {
               <h2>{editingPost ? "Edit Blog Article" : "Compose New Blog Article"}</h2>
               <button onClick={() => setIsEditorOpen(false)} style={{ background: "transparent", border: "none", fontSize: "1.3rem", cursor: "pointer" }}>×</button>
             </div>
-            
+
             <form onSubmit={handleSubmit} className={styles.modalBody}>
               <div className={styles.formGrid}>
                 <div className={`${styles.inputGroup} ${styles.formFullWidth}`}>

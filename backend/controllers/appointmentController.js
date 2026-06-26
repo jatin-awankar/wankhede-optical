@@ -8,7 +8,7 @@ const mockAppointmentsList = [
   {
     _id: "mock-appt-1",
     name: "Raj Awankar",
-    phone: "9422906969",
+    phone: "9422143176",
     email: "raj@example.com",
     date: new Date(Date.now() + 86400000 * 2).toISOString().split('T')[0],
     timeSlot: "11:00 AM - 12:00 PM",
@@ -42,10 +42,10 @@ const createAppointment = async (req, res) => {
     if (isNaN(bookingDate.getTime())) {
       return res.status(400).json({ message: "Invalid date format. Please submit a valid date." });
     }
-    
+
     const day = bookingDate.getDay(); // 0 = Sunday, 6 = Saturday
     if (day !== 0 && day !== 6) {
-      return res.status(400).json({ message: "Free eye testing is only available on Saturdays and Sundays. Please select a weekend date." });
+      return res.status(400).json({ message: "Eye testing is only available on Saturdays and Sundays. Please select a weekend date." });
     }
 
     if (isDBConnected()) {
@@ -70,7 +70,7 @@ const createAppointment = async (req, res) => {
         status: "Pending",
         createdAt: new Date().toISOString()
       };
-      
+
       mockAppointmentsList.unshift(mockAppointment);
       console.log("📅 Mock Appointment Saved:", mockAppointment);
       return res.status(201).json({

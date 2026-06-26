@@ -8,7 +8,7 @@ const testimonials = [
     name: 'Rajesh Sharma',
     location: 'Arvi',
     rating: 5,
-    text: 'Excellent service! Got my eyes tested for free and they helped me find the perfect frame. The quality of lenses is outstanding. Highly recommended!',
+    text: 'Excellent service! Got my eyes tested and they helped me find the perfect frame. The quality of lenses is outstanding. Highly recommended!',
     product: 'Rectangle Frame — Classic',
   },
   {
@@ -67,13 +67,13 @@ export default function Testimonials() {
                   <div className={styles.stars}>
                     {Array.from({ length: 5 }, (_, j) => (
                       <svg key={j} width="18" height="18" viewBox="0 0 24 24" fill={j < t.rating ? 'var(--color-accent)' : 'var(--color-border)'} stroke="none">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
                       </svg>
                     ))}
                   </div>
                   <p className={styles.text}>&ldquo;{t.text}&rdquo;</p>
                   <div className={styles.product}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
                     {t.product}
                   </div>
                   <div className={styles.author}>

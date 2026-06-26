@@ -38,7 +38,7 @@ const loginAdmin = async (req, res) => {
       // Offline mock fallback credentials
       const mockEmail = "admin@wankhedeoptical.com";
       const mockPassword = "admin_password_123";
-      
+
       if (email.toLowerCase() === mockEmail && password === mockPassword) {
         adminUser = {
           _id: "mock-admin-id-12345",
@@ -122,7 +122,7 @@ const getDashboardStats = async (req, res) => {
           {
             _id: "mock-appt-1",
             name: "Raj Awankar",
-            phone: "+91 94229 06969",
+            phone: "+91 94221 43176",
             email: "raj@example.com",
             date: new Date(Date.now() + 86400000 * 2), // tomorrow
             timeSlot: "11:00 AM - 12:00 PM",

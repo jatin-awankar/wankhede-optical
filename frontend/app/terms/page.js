@@ -29,12 +29,12 @@ export default function TermsAndConditionsPage() {
           <li>Sending a WhatsApp query does not reserve, hold, or complete a purchase of a frame. Inventory availability must be confirmed by our showroom staff.</li>
         </ul>
 
-        <h2>2. Free Eye Testing Appointments</h2>
+        <h2>2. Eye Testing Appointments</h2>
         <p>
-          We offer free computer eye checkup services under the following booking guidelines:
+          We offer computer eye checkup services under the following booking guidelines:
         </p>
         <ul>
-          <li>Free appointments are only conducted on <strong>Saturdays and Sundays</strong> during showroom hours.</li>
+          <li>Appointments are only conducted on <strong>Saturdays and Sundays</strong> during showroom hours.</li>
           <li>Online bookings via our booking portal are requests and are subject to availability. Walk-in appointments are also welcome, but online bookings receive priority.</li>
           <li>Our computerized checkups are standard vision assessments. They do not substitute for comprehensive medical ophthalmic exams.</li>
         </ul>
@@ -56,7 +56,7 @@ export default function TermsAndConditionsPage() {
 
         <h2>5. Limitation of Liability</h2>
         <p>
-          Wankhede Optical and its staff shall not be liable for any indirect or consequential damages arising from the use of this website, the information displayed in our blog articles, or diagnostic delays in free weekend appointments.
+          Wankhede Optical and its staff shall not be liable for any indirect or consequential damages arising from the use of this website, the information displayed in our blog articles, or diagnostic delays in weekend appointments.
         </p>
 
         <h2>6. Governing Law</h2>
@@ -68,7 +68,7 @@ export default function TermsAndConditionsPage() {
           <h3>Questions About Our Terms?</h3>
           <p>If you have any questions, clarifications, or would like to report an issue with the catalog descriptions, please visit or call us:</p>
           <p><strong>Store Location:</strong> Shivaji Chowk, Gaurakshan Complex, Arvi 442201</p>
-          <p><strong>Phone:</strong> +91 94229 06969</p>
+          <p><strong>Phone:</strong> +91 94221 43176</p>
           <p><strong>Direct Link:</strong> <Link href="/contact">Go to Contact Us</Link></p>
         </div>
       </section>

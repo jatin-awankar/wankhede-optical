@@ -33,7 +33,7 @@ export default function AdminAppointmentsPage() {
         {
           _id: "mock-appt-1",
           name: "Raj Awankar",
-          phone: "9422906969",
+          phone: "9422143176",
           email: "raj@example.com",
           date: new Date(Date.now() + 86400000 * 2).toISOString().split('T')[0],
           timeSlot: "11:00 AM - 12:00 PM",
@@ -80,9 +80,9 @@ export default function AdminAppointmentsPage() {
 
     if (searchQuery.trim() !== "") {
       const q = searchQuery.toLowerCase();
-      result = result.filter(a => 
-        a.name.toLowerCase().includes(q) || 
-        a.phone.includes(q) || 
+      result = result.filter(a =>
+        a.name.toLowerCase().includes(q) ||
+        a.phone.includes(q) ||
         (a.email && a.email.toLowerCase().includes(q))
       );
     }
@@ -105,7 +105,7 @@ export default function AdminAppointmentsPage() {
       });
 
       if (!res.ok) throw new Error("Failed to update status on server");
-      
+
       setMessage(`Appointment marked as ${newStatus}!`);
       setMessageType("success");
       fetchAppointments();
@@ -220,12 +220,11 @@ export default function AdminAppointmentsPage() {
                     </td>
                     <td>{appt.timeSlot}</td>
                     <td>
-                      <span className={`${styles.badge} ${
-                        appt.status === "Confirmed" ? styles.badgeConfirmed :
-                        appt.status === "Completed" ? styles.badgeCompleted :
-                        appt.status === "Cancelled" ? styles.badgeCancelled :
-                        styles.badgePending
-                      }`}>
+                      <span className={`${styles.badge} ${appt.status === "Confirmed" ? styles.badgeConfirmed :
+                          appt.status === "Completed" ? styles.badgeCompleted :
+                            appt.status === "Cancelled" ? styles.badgeCancelled :
+                              styles.badgePending
+                        }`}>
                         {appt.status}
                       </span>
                     </td>

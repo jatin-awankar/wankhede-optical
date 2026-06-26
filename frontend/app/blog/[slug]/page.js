@@ -5,7 +5,7 @@ const fallbackPosts = [
   {
     title: "How Often Should You Get Your Eyes Checked?",
     summary: "Regular eye exams are crucial for maintaining good vision. Learn the recommended schedule for different age groups.",
-    content: "<p>Regular eye examinations are a vital part of preventative health care. Many eye and vision problems have no obvious signs or symptoms, so you might not know a problem exists until it has progressed.</p><h4>Children (Under 18)</h4><p>Children should have their first comprehensive eye exam at 6 months of age, followed by another at age 3, and right before entering first grade. During school years, examinations every 2 years are recommended to ensure visual development doesn't interfere with learning progress.</p><h4>Adults (18 to 60)</h4><p>Healthy adults with no vision symptoms should have their eyes checked at least every 2 years. If you wear contact lenses or glasses, or have conditions like diabetes or high blood pressure, annual exams are strongly recommended.</p><h4>Seniors (Over 60)</h4><p>As we age, the risk of developing sight-threatening conditions like cataracts, glaucoma, and macular degeneration increases. Seniors should undergo comprehensive eye testing every year to safeguard visual health.</p><blockquote>Remember: Free diagnostic eye checkups are available every Saturday and Sunday at Wankhede Optical. Shivaji Chowk, Arvi showroom.</blockquote>",
+    content: "<p>Regular eye examinations are a vital part of preventative health care. Many eye and vision problems have no obvious signs or symptoms, so you might not know a problem exists until it has progressed.</p><h4>Children (Under 18)</h4><p>Children should have their first comprehensive eye exam at 6 months of age, followed by another at age 3, and right before entering first grade. During school years, examinations every 2 years are recommended to ensure visual development doesn't interfere with learning progress.</p><h4>Adults (18 to 60)</h4><p>Healthy adults with no vision symptoms should have their eyes checked at least every 2 years. If you wear contact lenses or glasses, or have conditions like diabetes or high blood pressure, annual exams are strongly recommended.</p><h4>Seniors (Over 60)</h4><p>As we age, the risk of developing sight-threatening conditions like cataracts, glaucoma, and macular degeneration increases. Seniors should undergo comprehensive eye testing every year to safeguard visual health.</p><blockquote>Remember: Diagnostic eye checkups are available every Saturday and Sunday at Wankhede Optical. Shivaji Chowk, Arvi showroom.</blockquote>",
     category: "Eye Health",
     readTime: "4 min read",
     slug: "how-often-eye-check",
@@ -111,7 +111,7 @@ export default async function BlogPostDetailPage({ params }) {
       </header>
 
       {/* Article Body */}
-      <div 
+      <div
         className={styles.postBody}
         dangerouslySetInnerHTML={{ __html: post.content }}
       />
@@ -119,7 +119,7 @@ export default async function BlogPostDetailPage({ params }) {
       {/* Share Section */}
       <div className={styles.shareBlock}>
         <h4 className={styles.shareTitle}>Share this article on WhatsApp:</h4>
-        <a 
+        <a
           href={getWhatsAppShareUrl()}
           target="_blank"
           rel="noopener noreferrer"
@@ -139,7 +139,7 @@ export default async function BlogPostDetailPage({ params }) {
           <div className={styles.authorRole}>Written by</div>
           <h3>Wankhede Optical Editorial Team</h3>
           <p className={styles.authorBio}>
-            Providing certified optical guidelines, frame style advisories, and clinical eye health 
+            Providing certified optical guidelines, frame style advisories, and clinical eye health
             information directly from our Shivaji Chowk, Arvi diagnostics complex.
           </p>
         </div>

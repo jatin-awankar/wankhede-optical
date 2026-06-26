@@ -115,13 +115,13 @@ export default function ProductsListClient() {
         const apiHost = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
         const queryParams = searchParams.toString();
         const res = await fetch(`${apiHost}/products?${queryParams}`);
-        
+
         if (!res.ok) throw new Error("Backend query failed");
         const data = await res.json();
         setFilteredProducts(data);
       } catch (err) {
         console.warn("⚠️ API fetch failed. Using frontend static data as fallback.", err.message);
-        
+
         // Static filter and sort fallback
         let result = [...products];
 
@@ -226,7 +226,7 @@ export default function ProductsListClient() {
 
   // WhatsApp link generator
   const getWhatsAppLink = (product) => {
-    const number = "919422906969";
+    const number = "919422143176";
     const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
     const message = `Hi Wankhede Optical, I am interested in inquiring about the following product:
 - Name: ${product.name}
@@ -244,7 +244,7 @@ export default function ProductsListClient() {
     activeGenders.forEach((v) => list.push({ key: "gender", value: v, label: GENDERS.find((g) => g.value === v)?.label || v }));
     activeColors.forEach((v) => list.push({ key: "color", value: v, label: COLOR_FILTERS.find((c) => c.name.toLowerCase() === v.toLowerCase())?.name || v }));
     activePrices.forEach((v) => list.push({ key: "price", value: v, label: PRICE_RANGES.find((p) => p.value === v)?.label || v }));
-    
+
     // Add Search query badge
     const activeSearch = searchParams.get("search");
     if (activeSearch) {

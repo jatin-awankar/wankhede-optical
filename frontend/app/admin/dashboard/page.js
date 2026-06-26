@@ -45,12 +45,12 @@ export default function AdminDashboardPage() {
           inquiries: 24,
           contacts: 6
         });
-        
+
         setRecentAppointments([
           {
             _id: "mock-appt-1",
             name: "Raj Awankar",
-            phone: "9422906969",
+            phone: "9422143176",
             email: "raj@example.com",
             date: new Date(Date.now() + 86400000 * 2).toISOString().split('T')[0],
             timeSlot: "11:00 AM - 12:00 PM",
@@ -194,12 +194,11 @@ export default function AdminDashboardPage() {
                         <div style={{ fontSize: "0.8rem", color: "var(--color-text-secondary)" }}>{appt.timeSlot}</div>
                       </td>
                       <td>
-                        <span className={`${styles.badge} ${
-                          appt.status === "Confirmed" ? styles.badgeConfirmed :
-                          appt.status === "Completed" ? styles.badgeCompleted :
-                          appt.status === "Cancelled" ? styles.badgeCancelled :
-                          styles.badgePending
-                        }`}>
+                        <span className={`${styles.badge} ${appt.status === "Confirmed" ? styles.badgeConfirmed :
+                            appt.status === "Completed" ? styles.badgeCompleted :
+                              appt.status === "Cancelled" ? styles.badgeCancelled :
+                                styles.badgePending
+                          }`}>
                           {appt.status}
                         </span>
                       </td>

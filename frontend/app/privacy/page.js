@@ -26,7 +26,7 @@ export default function PrivacyPolicyPage() {
         <ul>
           <li><strong>Contact Information:</strong> Name, phone number, and email address provided through our contact forms or booking portals.</li>
           <li><strong>Optical Prescriptions:</strong> Eye test measurements, sphere (SPH), cylinder (CYL), axis, pupillary distance (PD) values, and uploaded prescription slips or images.</li>
-          <li><strong>Appointment Details:</strong> Preferred dates and times slots for free computer eye test appointments.</li>
+          <li><strong>Appointment Details:</strong> Preferred dates and times slots for computer eye test appointments.</li>
           <li><strong>Inquiry Records:</strong> Product codes and colors you inquire about when launching our WhatsApp customer service.</li>
         </ul>
 
@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
           We use the information we collect to run our showroom diagnostics and digital catalog:
         </p>
         <ul>
-          <li>To schedule and confirm your free weekend eye test appointments.</li>
+          <li>To schedule and confirm your weekend eye test appointments.</li>
           <li>To pre-fill and format custom prescription inquiry messages sent to our WhatsApp Business chat.</li>
           <li>To answer customer queries submitted through our contact forms.</li>
           <li>To analyze popular lens styles and frame shapes to maintain local showroom inventory in Arvi.</li>
@@ -60,8 +60,8 @@ export default function PrivacyPolicyPage() {
           <h3>Contact Privacy Support</h3>
           <p>If you have any questions or concern regarding this policy or wish to delete your stored appointment entries, please reach out to us:</p>
           <p><strong>Showroom Address:</strong> Shivaji Chowk, Gaurakshan Complex, Arvi 442201</p>
-          <p><strong>Phone:</strong> +91 94229 06969</p>
-          <p><strong>WhatsApp Support:</strong> <a href="https://wa.me/919422906969" target="_blank" rel="noopener noreferrer">Message Showroom</a></p>
+          <p><strong>Phone:</strong> +91 94221 43176</p>
+          <p><strong>WhatsApp Support:</strong> <a href="https://wa.me/919422143176" target="_blank" rel="noopener noreferrer">Message Showroom</a></p>
         </div>
       </section>
     </div>

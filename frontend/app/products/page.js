@@ -3,7 +3,7 @@ import ProductsListClient from "./ProductsListClient";
 
 export const metadata = {
   title: "Shop Premium Eyewear | Wankhede Optical",
-  description: "Explore our collection of premium eyeglasses, sunglasses, contact lenses, and accessories. Premium quality, customizable lenses, and free eye testing in Arvi.",
+  description: "Explore our collection of premium eyeglasses, sunglasses, contact lenses, and accessories. Premium quality, customizable lenses, and eye testing in Arvi.",
 };
 
 export default function ProductsPage() {

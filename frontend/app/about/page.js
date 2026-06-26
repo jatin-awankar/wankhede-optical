@@ -25,15 +25,15 @@ const VALUES = [
   {
     icon: "❤️",
     title: "Community Care",
-    desc: "We prioritize local eye health by providing entirely free diagnostic eye checkups every Saturday and Sunday in-store."
+    desc: "We prioritize local eye health by providing diagnostic eye checkups every Saturday and Sunday in-store."
   }
 ];
 
 const TIMELINE = [
   {
-    year: "1995",
+    year: "1999",
     title: "Humble Beginnings",
-    desc: "Founded by Mr. Ramesh Wankhede in Shivaji Chowk, Arvi. Operating as a small local optician shop with a primary focus on hand-cut lenses and frames."
+    desc: "Founded by Mr. Chandrashekhar Wankhede in Shivaji Chowk, Arvi. Operating as a small local optician shop with a primary focus on hand-cut lenses and frames."
   },
   {
     year: "2005",
@@ -59,16 +59,10 @@ const TIMELINE = [
 
 const TEAM = [
   {
-    initials: "RW",
-    name: "Mr. Ramesh Wankhede",
+    initials: "CW",
+    name: "Mr. Chandrashekhar Wankhede",
     role: "Founder & Senior Optometrist",
-    bio: "With over 30 years of clinical experience, Mr. Ramesh oversees lens alignment fitting standards and continues to guide eyewear selection."
-  },
-  {
-    initials: "SW",
-    name: "Dr. Snehal Wankhede",
-    role: "Consulting Optometrist (M.Optom)",
-    bio: "Dr. Snehal specialized in advanced contact lenses, dry eyes diagnostics, and coordinates the Saturday/Sunday free eye testing clinic."
+    bio: "With over 30 years of clinical experience, Mr. Chandrashekhar oversees lens alignment fitting standards and continues to guide eyewear selection."
   }
 ];
 
@@ -79,30 +73,30 @@ export default function AboutPage() {
       <section className={styles.hero}>
         <h1 className={styles.title}>Our Story</h1>
         <p className={styles.subtitle}>
-          Clarity you can trust. Serving Arvi with premium eyewear and expert diagnostics since 1995.
+          Clarity you can trust. Serving Arvi with premium eyewear and expert diagnostics since 1999.
         </p>
       </section>
 
       {/* Brand Story */}
       <section className={styles.storySection}>
         <div className={styles.storyContent}>
-          <h2>Over 30 Years of Visual Excellence</h2>
+          <h2>Over 27 Years of Visual Excellence</h2>
           <p>
-            Wankhede Optical was established with a singular, clear objective: to bring high-quality, 
-            precision-fitted eyewear to the residents of Arvi. What began as a humble local workshop has 
+            Wankhede Optical was established with a singular, clear objective: to bring high-quality,
+            precision-fitted eyewear to the residents of Arvi. What began as a humble local workshop has
             evolved into Shivaji Chowk&apos;s premier destination for custom optical prescriptions.
           </p>
           <div className={styles.storyHighlight}>
             &ldquo;We believe that premium eye care should never be a luxury. Correcting your vision enhances your connection to the world around you.&rdquo;
           </div>
           <p>
-            We don&apos;t just sell frames; we provide personalized consults to match frame weights, shapes, and lens specifications 
-            to your specific daily life. Whether you need heavy duty blue-light blocking computer glasses or ultra-lightweight titanium 
+            We don&apos;t just sell frames; we provide personalized consults to match frame weights, shapes, and lens specifications
+            to your specific daily life. Whether you need heavy duty blue-light blocking computer glasses or ultra-lightweight titanium
             alloy structures, our family business welcomes yours.
           </p>
         </div>
         <div className={styles.storyVisual}>
-          <div className={styles.yearBadge}>1995</div>
+          <div className={styles.yearBadge}>1999</div>
           <div className={styles.yearLabel}>Established in Arvi</div>
           <div className={styles.trustStat}>
             <div className={styles.statValue}>15,000+</div>

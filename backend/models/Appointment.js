@@ -8,7 +8,7 @@ const appointmentSchema = new mongoose.Schema({
   timeSlot: { type: String, required: true }, // e.g. "11:00 AM - 12:00 PM"
   status: { 
     type: String, 
-    enum: ["Pending", "Confirmed", "Cancelled"], 
+    enum: ["Pending", "Confirmed", "Completed", "Cancelled"], 
     default: "Pending" 
   }
 }, { timestamps: true });

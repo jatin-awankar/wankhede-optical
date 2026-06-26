@@ -13,7 +13,7 @@ const TRYON_PRODUCTS = products.filter(
 export default function TryOnPage() {
   const [selectedProduct, setSelectedProduct] = useState(TRYON_PRODUCTS[0]);
   const [selectedColorIndex, setSelectedColorIndex] = useState(0);
-  
+
   // Photo states
   const [uploadedImage, setUploadedImage] = useState(null);
   const [isWebcamActive, setIsWebcamActive] = useState(false);
@@ -88,7 +88,7 @@ export default function TryOnPage() {
 
   // WhatsApp redirect pre-filled message generator
   const getWhatsAppInquiryUrl = () => {
-    const number = "919422906969";
+    const number = "919422143176";
     const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
     const colorName = selectedProduct.colors[selectedColorIndex]?.name || "Default";
     const message = `Hi Wankhede Optical, I tried on this frame in your Virtual Try-On Room and really liked the style:
@@ -344,9 +344,8 @@ Is this style currently in stock at your Shivaji Chowk, Arvi showroom?`;
               return (
                 <div
                   key={prod.id}
-                  className={`${styles.productItem} ${
-                    isActive ? styles.productItemActive : ""
-                  }`}
+                  className={`${styles.productItem} ${isActive ? styles.productItemActive : ""
+                    }`}
                   onClick={() => handleProductSwitch(prod)}
                 >
                   <img

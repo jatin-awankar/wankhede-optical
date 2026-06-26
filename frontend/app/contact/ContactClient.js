@@ -42,10 +42,10 @@ export default function ContactClient() {
       });
 
       if (!res.ok) throw new Error("Server returned error status");
-      
+
       setStatusMsg("✓ Thank you! Your message has been received. Our optical team will connect with you shortly.");
       setStatusType("success");
-      
+
       // Reset form
       setName("");
       setPhone("");
@@ -56,7 +56,7 @@ export default function ContactClient() {
       console.warn("⚠️ API contact submit failed. Simulating local fallback submission.", err.message);
       setStatusMsg("✓ Message received (offline mock mode). We'll respond shortly!");
       setStatusType("success");
-      
+
       // Reset form
       setName("");
       setPhone("");
@@ -100,7 +100,10 @@ export default function ContactClient() {
                 <span className={styles.infoIcon}>📞</span>
                 <div className={styles.infoText}>
                   <h4>Call Customer Support</h4>
-                  <p>+91 94229 06969</p>
+                  <p>+91 94221 43176</p>
+                  <p style={{ marginTop: "4px", fontSize: "0.88rem", color: "var(--color-text-secondary)" }}>
+                    Alt: +91 88304 22486 / +91 77449 29392
+                  </p>
                 </div>
               </div>
 
@@ -117,8 +120,7 @@ export default function ContactClient() {
                 <div className={styles.infoText}>
                   <h4>Showroom Timings</h4>
                   <p>
-                    Monday – Saturday: 10:00 AM – 8:00 PM<br />
-                    Sunday: 10:00 AM – 4:00 PM
+                    Open Daily: 10:00 AM – 9:00 PM
                   </p>
                 </div>
               </div>
@@ -126,8 +128,8 @@ export default function ContactClient() {
               <div className={styles.infoItem}>
                 <span className={styles.infoIcon}>👁️</span>
                 <div className={styles.infoText}>
-                  <h4>Free Eye Testing Schedule</h4>
-                  <p>Saturdays & Sundays only during operating showroom hours.</p>
+                  <h4>Eye Testing Schedule</h4>
+                  <p>Saturdays & Sundays: 10:00 AM – 9:00 PM</p>
                 </div>
               </div>
             </div>
@@ -137,7 +139,7 @@ export default function ContactClient() {
           <div className={styles.whatsappBlock}>
             <p>Need a faster response? Click to connect with our optical consultants instantly.</p>
             <a
-              href="https://wa.me/919422906969?text=Hi%20Wankhede%20Optical,%20I'd%20like%20to%20inquire%20about%20your%20eyewear%20frames..."
+              href="https://wa.me/919422143176?text=Hi%20Wankhede%20Optical,%20I'd%20like%20to%20inquire%20about%20your%20eyewear%20frames..."
               target="_blank"
               rel="noopener noreferrer"
               className={styles.whatsappBtn}

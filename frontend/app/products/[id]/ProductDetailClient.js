@@ -27,7 +27,7 @@ export default function ProductDetailClient({ product, relatedProducts }) {
   const [isWebcamActive, setIsWebcamActive] = useState(false);
   const [webcamStream, setWebcamStream] = useState(null);
   const [uploadedFaceImage, setUploadedFaceImage] = useState(null);
-  
+
   // VTO Positioning parameters
   const [scale, setScale] = useState(100);
   const [offsetX, setOffsetX] = useState(0);
@@ -148,7 +148,7 @@ export default function ProductDetailClient({ product, relatedProducts }) {
 
   // WhatsApp click handler
   const getWhatsAppUrl = () => {
-    const number = "919422906969";
+    const number = "919422143176";
     const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
     let message = `Hi Wankhede Optical, I am interested in inquiring about this eyewear:
 - Name: ${product.name}
@@ -224,7 +224,7 @@ Patient Phone: ${prescriptionForm.phone}`;
       setReviewsList([savedReview, ...reviewsList]);
     } catch (err) {
       console.warn("⚠️ API review post failed. Appending review locally as mock fallback.", err.message);
-      
+
       const newReview = {
         id: Date.now(),
         author: newAuthor,
@@ -505,7 +505,7 @@ Patient Phone: ${prescriptionForm.phone}`;
                           <div>CYL (Cylindrical)</div>
                           <div>Axis (Tilt)</div>
                         </div>
-                        
+
                         <div className={styles.gridRow}>
                           <div className={styles.eyeLabel}>OD (Right Eye)</div>
                           <div>
@@ -638,7 +638,7 @@ Patient Phone: ${prescriptionForm.phone}`;
             <div className={styles.eyeTestBox}>
               <span className={styles.eyeTestIcon}>👁️</span>
               <div className={styles.eyeTestText}>
-                <h4>Free Eye Testing in Store</h4>
+                <h4>Eye Testing in Store</h4>
                 <p>Every Saturday & Sunday. Visit us at Shivaji Chowk, Gaurakshan Complex, Arvi to check your eyes with advanced equipment.</p>
               </div>
             </div>
@@ -896,7 +896,7 @@ Patient Phone: ${prescriptionForm.phone}`;
                       <span className={styles.reviewAuthor}>{rev.author}</span>
                       <span className={styles.reviewDate}>{rev.date}</span>
                     </div>
-                    
+
                     <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "10px" }}>
                       <div className={styles.stars}>
                         {"★".repeat(Math.round(rev.rating || 5)) + "☆".repeat(5 - Math.round(rev.rating || 5))}
@@ -909,7 +909,7 @@ Patient Phone: ${prescriptionForm.phone}`;
                     </div>
 
                     <p className={styles.reviewComment}>{rev.comment}</p>
-                    
+
                     {rev.photo && (
                       <div className={styles.reviewPhotoAttachment}>
                         <img src={rev.photo} alt="User submitted product photo" />
@@ -927,7 +927,7 @@ Patient Phone: ${prescriptionForm.phone}`;
             {/* Write a review form */}
             <form className={styles.reviewForm} onSubmit={handleReviewSubmit}>
               <h3 className={styles.sectionTitle} style={{ marginBottom: "20px" }}>Share Your Feedback</h3>
-              
+
               {reviewSubmitted && (
                 <div style={{
                   background: "#eafaf1",

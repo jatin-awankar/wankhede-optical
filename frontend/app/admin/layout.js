@@ -49,9 +49,9 @@ export default function AdminLayout({ children }) {
   if (loading) {
     return (
       <div style={{
-        minHeight: "100vh", 
-        display: "flex", 
-        justifyContent: "center", 
+        minHeight: "100vh",
+        display: "flex",
+        justifyContent: "center",
         alignItems: "center",
         background: "var(--color-bg-warm)",
         fontFamily: "var(--font-body)",
@@ -59,16 +59,17 @@ export default function AdminLayout({ children }) {
       }}>
         <div style={{ textAlign: "center" }}>
           <div style={{
-            width: "40px", 
-            height: "40px", 
-            border: "3px solid var(--color-border)", 
-            borderTopColor: "var(--color-accent)", 
-            borderRadius: "50%", 
+            width: "40px",
+            height: "40px",
+            border: "3px solid var(--color-border)",
+            borderTopColor: "var(--color-accent)",
+            borderRadius: "50%",
             animation: "spin 1s linear infinite",
             margin: "0 auto 16px"
           }}></div>
           <p style={{ fontSize: "0.9rem", fontWeight: 500 }}>Verifying Credentials...</p>
-          <style dangerouslySetInnerHTML={{__html: `
+          <style dangerouslySetInnerHTML={{
+            __html: `
             @keyframes spin {
               to { transform: rotate(360deg); }
             }
@@ -152,7 +153,7 @@ export default function AdminLayout({ children }) {
             <p>
               {pathname === "/admin/dashboard" && "Quick business health metrics overview"}
               {pathname === "/admin/products" && "Add, update, or remove optical frames from the store catalog"}
-              {pathname === "/admin/appointments" && "Manage Saturday/Sunday free computerized eye test schedules"}
+              {pathname === "/admin/appointments" && "Manage Saturday/Sunday computerized eye test schedules"}
               {pathname === "/admin/inquiries" && "Logs and metrics tracking customer WhatsApp catalog click inquiry requests"}
               {pathname === "/admin/reviews" && "Approve or moderate customer review ratings and comment cards"}
               {pathname === "/admin/blogs" && "Compose and edit advice guides, tips, and articles"}
